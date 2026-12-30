@@ -1,0 +1,22 @@
+body{
+    background-color: aqua;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    color: darkblue;
+    font-size: 40px;
+}
+p{
+    color: red;
+    font-size: large;
+   
+    
+}
+button{
+    background: green;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+}
