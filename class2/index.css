@@ -1,0 +1,29 @@
+h5{
+    color: black;
+    font-size: larger;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: cyan;
+    border-radius: 7px;
+}
+h6{
+      color: slategray;
+    font-size: larger;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+       border:1px solid seagreen;
+       padding: 12px 25px;
+
+}
+#para{
+    color: green;
+    font-size: 23px;
+}
+button{
+background-color: blue;
+color: white;
+padding: 25px,25px;
+border: none;
+border-radius: 8px;
+width: 100px;
+height: 40px;
+}
