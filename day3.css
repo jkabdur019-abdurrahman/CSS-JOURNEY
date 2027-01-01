@@ -1,0 +1,97 @@
+
+/* =================================
+   DAY 03 - CSS SYNTAX AND COMMENTS
+================================= */
+
+
+/* Body Styling */
+
+body{
+    background-color: lightyellow;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header Styling */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation Links */
+a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+/* Main Content */
+main {
+    padding: 20px;
+}
+
+
+/* Section Styling */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* Heading Styling */
+h2 {
+    color: darkblue;
+    font-size: 24px;
+}
+
+
+/* Paragraph Styling */
+p {
+    color: gray;
+    font-size: 16px;
+}
+
+
+/* Important Text */
+strong {
+    color: green;
+}
+
+
+/* Span Styling */
+span {
+    color: red;
+    font-weight: bold;
+}
+
+
+/* Button Styling */
+button {
+    background-color: green;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Article Styling */
+article {
+    background-color: lightblue;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* Footer Styling */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
