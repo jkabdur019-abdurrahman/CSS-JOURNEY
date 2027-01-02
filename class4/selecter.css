@@ -1,0 +1,81 @@
+/* 1 .Universal selecter */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* 2.Element selecter*/
+body{
+     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: Arial,  sans-serif;
+    background-color: lightyellow;
+}
+/* 3. id selecter */
+#website-header{
+    color: white;
+    background-color: navy;
+    padding: 20px;
+    text-align: center;
+}
+/* 3. id selecter */
+#main-title{
+    text-align: center;
+    color: yellow;
+} 
+.link{
+    color: white;
+    text-decoration: none;
+    margin: 100px;
+
+}
+/* 4.class selecter */
+.intro{
+    background-color: white;
+    padding: 20px;
+    margin: 20;
+}
+/* 4.class selecter */
+.green-heading{
+    color: green;
+}
+/* 4.class selecter */
+.skills{
+    background-color: lightblue;
+     padding: 20px;
+    margin: 20;
+}
+
+/* 4.class selecter */
+.massege{
+text-align: center;
+padding: 20px;
+}
+/* 4.class selecter */
+.learn-btn{
+    margin-top: 10px;
+    color: white;
+    background-color: green;
+    height: 40px;
+     width: 100px;
+     border-radius: 10px;
+     border: none;
+     box-shadow: 10,5,6,5 blue;
+     cursor: pointer;
+}
+
+
+
+
+
+#website-footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    
+}
